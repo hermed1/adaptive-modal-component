@@ -1,0 +1,20 @@
+{
+  "name": "adaptive-modal-component",
+  "version": "1.0.2",
+  "description": "Customisable confirmation modal in React",
+  "keywords": [
+    "Modal",
+    "confirmation",
+    "custom",
+    "dialog",
+    "customisable",
+    "popup"
+  ],
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "ConfirmationModal.jsx",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
